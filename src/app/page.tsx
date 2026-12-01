@@ -10,7 +10,6 @@ import { Portfolio } from "@/components/sections/Portfolio";
 import { Pricing } from "@/components/sections/Pricing";
 import { Process } from "@/components/sections/Process";
 import { WhyUs } from "@/components/sections/WhyUs";
-import { Founder } from "@/components/sections/Founder";
 import { Stats } from "@/components/sections/Stats";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { FAQ } from "@/components/sections/FAQ";
@@ -50,10 +49,7 @@ export default function Home() {
       {/* 11. Kenapa PrajaLinks (Poin Jujur & Terbukti) */}
       <WhyUs />
 
-      {/* 12. Di Balik PrajaLinks (Founder & Dedikasi) */}
-      <Founder />
-
-      {/* 13. Statistik (Count-up Angka Nyata) */}
+      {/* 12. Statistik (Count-up Angka Nyata) */}
       <Stats />
 
       {/* 14. Testimoni (Explicit Placeholder Transparan) */}

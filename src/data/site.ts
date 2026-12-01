@@ -815,12 +815,6 @@ export const siteData: SiteConfig = {
   },
   faqs: [
     {
-      question: "Siapa pemilik atau founder PrajaLinks?",
-      answer:
-        "PrajaLinks didirikan dan dimiliki langsung oleh Fauzan Bagus Prasetyo sebagai Owner dan Lead Software Engineer. Berbasis di Ponorogo, Jawa Timur, PrajaLinks melayani rekayasa website profesional, aplikasi mobile/web kustom, dan asistensi tugas coding untuk seluruh wilayah Indonesia.",
-      category: "Tentang PrajaLinks",
-    },
-    {
       question: "Berapa lama proses pembuatan website di PrajaLinks?",
       answer:
         "Untuk Paket Starter (1 halaman landing page), pengerjaan rata-rata memakan waktu 3 - 5 hari kerja. Paket Bisnis (5-7 halaman) membutuhkan 7 - 10 hari kerja. Sementara Paket Pro atau Custom sistem desa umumnya selesai dalam 14 - 21 hari kerja, tergantung kelengkapan materi dan waktu respons saat revisi.",
